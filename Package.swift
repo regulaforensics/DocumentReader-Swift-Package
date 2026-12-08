@@ -1,11 +1,11 @@
-// swift-tools-version:5.5
+// swift-tools-version:5.7
 import PackageDescription
 
 let packageName = "DocumentReader"
 
 let package = Package(
     name: "DocumentReader",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "DocumentReader",
@@ -15,13 +15,13 @@ let package = Package(
         .package(
             name: "RegulaCommon",
             url: "https://github.com/regulaforensics/RegulaCommon-Swift-Package.git",
-            .exact("9.11.3120-rc")),
+            .exact("9.11.3137-rc")),
     ],
     targets: [
         .binaryTarget(
             name: "DocumentReader",
-            url: "https://pods.regulaforensics.com/Stage/DocumentReaderStage/9.11.7504/DocumentReaderStage-9.11.7504.zip",
-            checksum: "2ed2c16742c9660b49ab9cb0d8e93ba62cb2997f27cd40ab75c3826214106e0a"),
+            url: "https://pods.regulaforensics.com/Stage/DocumentReaderStage/9.11.7517/DocumentReaderStage-9.11.7517.zip",
+            checksum: "bd75562581fb00ad3ab4f51e8644b3a97b738119fd1e6180dcb41cd4db1a55ad"),
         .target(
             name: "\(packageName)Common",
             dependencies: [
