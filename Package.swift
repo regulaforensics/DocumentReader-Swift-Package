@@ -20,8 +20,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DocumentReader",
-            url: "https://pods.regulaforensics.com/Stage/DocumentReaderStage/9.12.7616/DocumentReaderStage-9.12.7616.zip",
-            checksum: "076e3a26f0aad0c6fdb7488e4a6d465cc5904fe6bb5c9f08c1f97bdacfca3351"),
+            url: "https://pods.regulaforensics.com/Stage/DocumentReaderStage/9.12.7617/DocumentReaderStage-9.12.7617.zip",
+            checksum: "b51fce909f386e54ef3a66cea553ed878cbef86205bd53f5075c59d3c0d00fd1"),
         .target(
             name: "\(packageName)Common",
             dependencies: [
