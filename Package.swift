@@ -15,13 +15,13 @@ let package = Package(
         .package(
             name: "RegulaCommon",
             url: "https://github.com/regulaforensics/RegulaCommon-Swift-Package.git",
-            .exact("9.12.3203-nightly")),
+            .exact("9.12.3206-rc")),
     ],
     targets: [
         .binaryTarget(
             name: "DocumentReader",
-            url: "https://pods.regulaforensics.com/Nightly/DocumentReaderNightly/9.12.7643/DocumentReaderNightly-9.12.7643.zip",
-            checksum: "26c2a1063b1500726e25f8e310abca247f34fb27f1a5d2cb8d738f8c161150a1"),
+            url: "https://pods.regulaforensics.com/Stage/DocumentReaderStage/9.12.7644/DocumentReaderStage-9.12.7644.zip",
+            checksum: "c109a4763c13ef455e274233fa1f82c30c77b2b72f66bb264f3c564927764e9a"),
         .target(
             name: "\(packageName)Common",
             dependencies: [
